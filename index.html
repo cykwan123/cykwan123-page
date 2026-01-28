@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jimmy Kwan — Computer Science Student</title>
+    <!-- Tailwind Play CDN for quick styling (good for small static sites) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-900 antialiased">
+    <header class="bg-white/60 backdrop-blur sticky top-0 z-30 shadow-sm">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="#home" class="text-lg font-semibold">Jimmy Kwan</a>
+          <div class="flex items-center gap-4">
+            <button id="themeToggle" aria-label="Toggle theme" class="p-2 rounded-md hover:bg-gray-100">
+              <svg id="themeIcon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m8.66-9H21M3 12H2.34M18.36 5.64l-.7.7M6.34 17.66l-.7.7M18.36 18.36l-.7-.7M6.34 6.34l-.7-.7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="home" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        <div class="md:col-span-1 flex justify-center md:justify-start">
+          <div class="profile-wrap rounded-full shadow-lg">
+            <img src="profile-photo.webp" alt="Jimmy Kwan profile photo" class="profile-img rounded-full" />
+          </div>
+        </div>
+
+        <div class="md:col-span-2">
+          <h1 class="text-3xl sm:text-4xl font-extrabold mb-2">Jimmy Kwan</h1>
+          <p class="text-indigo-600 font-medium mb-4">Computer Science student at The Hong Kong Polytechnic University</p>
+
+          <p class="text-gray-700 mb-6 leading-relaxed">
+            I am a PolyU student majoring in Computer Science. I like learning by building things and iterating fast.
+          </p>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="mailto:24123102d@connect.polyu.hk" class="inline-flex items-center gap-2 bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700">
+              Email
+            </a>
+            <a href="#skills" class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-gray-200 hover:bg-gray-100">My Skills</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="mt-12 bg-white rounded-lg p-6 shadow-sm">
+        <h2 class="text-2xl font-semibold mb-3">My Skills</h2>
+        <p class="text-gray-700">I keep failing everything I do! Until I succeed.</p>
+        <div class="mt-4 text-sm text-gray-500">(This is my personal mantra — persistence and iteration help me learn.)</div>
+      </section>
+
+      <section id="contact" class="mt-8">
+        <h3 class="text-lg font-medium mb-2">Contact</h3>
+        <p class="text-gray-700">Email: <a href="mailto:24123102d@connect.polyu.hk" class="text-indigo-600">24123102d@connect.polyu.hk</a></p>
+      </section>
+    </main>
+
+    <footer class="border-t mt-12 py-6">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-gray-500">
+        © <span id="year"></span> Jimmy Kwan. Built with Tailwind CSS.
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

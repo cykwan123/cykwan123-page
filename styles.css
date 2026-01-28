@@ -1,0 +1,29 @@
+/* Small custom styles to complement Tailwind */
+.root {
+  --profile-size: 160px;
+}
+
+/* Wrapper creates the visible ring so the inner image isn't cropped */
+.profile-wrap {
+  display: inline-block;
+  padding: 8px; /* ring thickness */
+  background: rgba(255,255,255,0.9);
+  border-radius: 9999px;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .profile-wrap { padding: 6px; }
+  .profile-img { width: 120px; height: 120px; }
+}
+
+/* Dark theme tweaks (applied with .dark on <html>) */
+.dark body { background-color: #0b1220; color: #e6eef8; }
+.dark header { background-color: rgba(2,6,23,0.6); }
+.dark .profile-wrap { background: rgba(0,0,0,0.6); }
